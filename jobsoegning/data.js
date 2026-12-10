@@ -1,7 +1,7 @@
 window.JobSearchData = {
   "metadata": {
     "title": "Jobsøgning · udvidet prioritering",
-    "date": "2026-11-25",
+    "date": "2026-12-10",
     "origin": "Spentrup by – ingen privat gadeadresse",
     "max_drive_minutes": 45,
     "recurring_automation": false,
@@ -24,7 +24,7 @@ window.JobSearchData = {
       "https://lommepenge.sparkron.dk/-/media/sparekassenkronjylland/pdf-filer/tilgaengelighed/tilgngelighedserklring_sparekassen_kronjylland.pdf?rev=a670ab4e96814cf793f75621d3c1d5fa"
     ],
     "schema": "extruda-jobsearch-v1",
-    "count": 113,
+    "count": 115,
     "publication": "Offentlig side med noindex/nofollow. Alle med linket og GitHub-adgang til det offentlige repo kan læse data. Ingen adgangsbeskyttelse.",
     "expansion": {
       "date": "2026-11-07",
@@ -39,7 +39,7 @@ window.JobSearchData = {
       ],
       "limitations": "Geografiske portalfiltre er discovery, ikke bevis for 45 minutters køretid. Ingen komplet kontrol af LinkedIn eller alle arbejdsgivere. Ukendt slutdato vises som løbende frist."
     },
-    "latest_batch": "uopfordret-praktik-2026-11-25",
+    "latest_batch": "application-pages-2026-12-10",
     "screening_policy": "Opgaverelevans først. Uddannelseskrav må ikke alene udelukke et opslag. Uddannelses-, erfarings- og certifikatgab beskrives særskilt; relevans er ikke bevis for adgang til stillingen.",
     "recheck": {
       "date": "2026-11-07",
@@ -4398,6 +4398,84 @@ window.JobSearchData = {
       "package_ready": true,
       "package_folder": "0038_Bostedet-Neptunvej_Uopfordret-praktik_2026-11-25",
       "sharing_url": "https://extruda.dk/0038/"
+    },
+    {
+      "id": "jobnet-e2a07fd0-0709-4cfe-afe1-8209ec162ae4",
+      "application_id": "0039",
+      "package_ready": true,
+      "package_folder": "0039_Arkil_Administrativ-assistent_2027-01-03",
+      "sharing_url": "https://extruda.dk/0039/",
+      "title": "Administrativ assistent",
+      "company": "Arkil · Bro & Beton",
+      "place": "Randers SV",
+      "address": "Tinvej 9, 8940 Randers SV",
+      "drive_minutes": null,
+      "drive_verified": false,
+      "drive_status": "Køretid fra Spentrup ikke kontrolleret",
+      "route_url": "",
+      "deadline": "2027-01-03",
+      "hours": "Fuldtid",
+      "workload": "full",
+      "employment": "Fast",
+      "shifts": "Dag · fleksibilitet aftales",
+      "contact": "Markus Nikolaj Stamnes · 20 75 68 56",
+      "match": 3,
+      "tracks": [
+        2,
+        3
+      ],
+      "match_reason": "Handelsbaggrund, økonomisk forståelse, Dynamics og dokumentation. Erfaring med selvstændig lønkørsel og bogholderi er ikke dokumenteret.",
+      "requirements": "Erfaring med bogholderi; gerne økonomi- eller administrationsuddannelse. Microsoft Office; D365/NAV er en fordel.",
+      "clarify": "Læs pakken og afklar oplæring i løn og bogholderi. Upload CV via Emply. Afdelingen flytter til Lystrup i 2. kvartal 2028.",
+      "next_action": "Læs pakken og afklar oplæring i løn og bogholderi. Upload CV via Emply. Afdelingen flytter til Lystrup i 2. kvartal 2028.",
+      "checked_on": "2026-12-09",
+      "source_url": "https://arkil.career.emply.com/ad/administrativ-assistent-til-arkils-bro-beton-afdeling-i-randers/ip0mrh/da",
+      "source_portal": "Arkil / Emply",
+      "application_method": "Portal",
+      "application_url": "https://arkil.career.emply.com/apply/administrativ-assistent-til-arkils-bro-beton-afdeling-i-randers/ip0mrh",
+      "priority": "clarify",
+      "rank": 2,
+      "vacancy_status": "Opslag læst 9. december 2026. Pakke dateret 5. december; ingen registreret indsendelse.",
+      "batch": "application-pages-2026-12-10"
+    },
+    {
+      "id": "jobnet-9f075c3f-de87-4fb7-ac0a-2ab12bd0fe4b",
+      "application_id": "0040",
+      "package_ready": true,
+      "package_folder": "0040_CJ-Hvidevareservice_Kontorassistent_2026-12-31",
+      "sharing_url": "https://extruda.dk/0040/",
+      "title": "Kontorassistent",
+      "company": "CJ Hvidevareservice Randers",
+      "place": "Randers NV",
+      "address": "Hvedevej 5, 8920 Randers NV",
+      "drive_minutes": null,
+      "drive_verified": false,
+      "drive_status": "Køretid fra Spentrup ikke kontrolleret",
+      "route_url": "",
+      "deadline": "2026-12-31",
+      "hours": "Fuldtid",
+      "workload": "full",
+      "employment": "Fast",
+      "shifts": "Man–tor 08–16 · fredag 08–15.30",
+      "contact": "Katrine Dinesen · katrine@cjservice.dk",
+      "match": 4,
+      "tracks": [
+        2,
+        3
+      ],
+      "match_reason": "Kundeservice og salg, teknisk rådgivning, tilbud og reservedelsdata matcher opgaverne. Specifikke produkter og arbejdsgange skal læres.",
+      "requirements": "Kundeservice, tilbud, bestillinger, sager, dansk og engelsk samt IT-flair. Oplæring tilbydes; lignende erfaring er ikke et krav.",
+      "clarify": "Gennemlæs Kontakt.eml med vedhæftet ansøgning og CV. Send selv til Katrine. Opstart hurtigst muligt eller senest 1. januar 2027.",
+      "next_action": "Gennemlæs Kontakt.eml med vedhæftet ansøgning og CV. Send selv til Katrine. Opstart hurtigst muligt eller senest 1. januar 2027.",
+      "checked_on": "2026-12-09",
+      "source_url": "https://jobnet.dk/find-job/9f075c3f-de87-4fb7-ac0a-2ab12bd0fe4b",
+      "source_portal": "Jobnet",
+      "application_method": "Mail: katrine@cjservice.dk",
+      "application_url": "mailto:katrine@cjservice.dk",
+      "priority": "apply",
+      "rank": 1,
+      "vacancy_status": "Opslag læst 9. december 2026. Pakke dateret 5. december; ingen registreret indsendelse.",
+      "batch": "application-pages-2026-12-10"
     }
   ]
 };
