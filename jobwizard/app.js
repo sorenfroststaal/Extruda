@@ -134,7 +134,7 @@ function flushPreview(){
  previewTimer=undefined;
  render();
 }
-$('#settings').addEventListener('input',e=>{
+$('#settings').addEventListener('input',e=>{if(e.target.id==='share-box'&&e.target.checked&&!on('share-qr')&&!on('share-link')&&!on('share-copy-show')){$('#share-qr').checked=true;$('#share-link').checked=true;}
  if(e.target.id==='application-ronaldo-show'&&e.target.checked)$('#application-vision-show').checked=true;
  clearTimeout(previewTimer);
  previewTimer=undefined;

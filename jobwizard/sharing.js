@@ -7,22 +7,25 @@
  codeField.value=[...bytes].map(n=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n%32]).join('');
  const valid=()=>/^[A-Za-z0-9]{4,12}$/.test(codeField.value);
  const url=()=>`https://extruda.dk/${codeField.value}`;
+ const destination=()=>$('#share-destination')?.value==='home'?'home':'application';
+ const linkUrl=()=>destination()==='home'?'https://extruda.dk/':url();
+ const linkValid=()=>destination()==='home'||valid();
  function error(message){status.textContent=message;codeField.setAttribute('aria-invalid','true');codeField.focus()}
  function box(){
-  const section=document.createElement('section');section.className='section-card share-card';
+  const section=document.createElement('section');section.className='section-card share-card';section.dataset.shareDestination=destination();
   if(on('share-logo')){
    const heading=document.createElement('div');heading.className='section-title share-heading';
    const img=document.createElement('img');img.src='../Assets/Icons/work/extruda.svg';img.alt='';
    const title=document.createElement('h2');title.textContent='extruda.dk';heading.append(img,title);section.append(heading);
   }
   const row=document.createElement('div');row.className='share-card-body';const copy=document.createElement('div');
-  if(on('share-copy-show')){const p=document.createElement('p');p.textContent=$('#share-copy').value.replaceAll('{link}',url().replace('https://',''));copy.append(p)}
-  if(on('share-link')&&valid()){const a=document.createElement('a');a.href=url();a.textContent=url().replace('https://','');copy.append(a)}
+  if(on('share-copy-show')){const p=document.createElement('p');p.textContent=$('#share-copy').value.replaceAll('{link}',linkUrl().replace('https://',''));copy.append(p)}
+  if(on('share-link')&&linkValid()){const a=document.createElement('a');a.href=linkUrl();a.textContent=linkUrl().replace('https://','');copy.append(a)}
   row.append(copy);
-  if(on('share-qr')&&valid()&&typeof qrcode==='function'){
-   const qr=qrcode(0,'M');qr.addData(url());qr.make();
+  if(on('share-qr')&&linkValid()&&typeof qrcode==='function'){
+   const qr=qrcode(0,'M');qr.addData(linkUrl());qr.make();
    const holder=document.createElement('div');holder.className='share-qr';holder.innerHTML=qr.createSvgTag({cellSize:3,margin:12,scalable:true});
-   holder.firstElementChild.setAttribute('role','img');holder.firstElementChild.setAttribute('aria-label','QR: '+url());row.append(holder);
+   holder.firstElementChild.setAttribute('role','img');holder.firstElementChild.setAttribute('aria-label','QR: '+linkUrl());row.append(holder);
   }
   section.append(row);return section;
  }
